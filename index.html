@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-PT" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUGA - Câmara Municipal de Aveiro</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts: Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="imagens/favicon_buga.png?v=1">
+    <link rel="shortcut icon" href="imagens/favicon_buga.png?v=1">
+
+</head>
+
+<body>
+
+        <!-- FAIXAS LATERAIS (padrão azulejo) -->
+    <div class="azulejo-rail azulejo-rail--left" aria-hidden="true"></div>
+    <div class="azulejo-rail azulejo-rail--right" aria-hidden="true"></div>
+
+        <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header class="site-header">
+        <div class="header-inner">
+            <nav class="site-navigation" aria-label="Menu Principal">
+                <ul class="menu">
+                    <li><a href="#buga2">BUGA II</a></li>
+                    <li><a href="#comofunciona">Dispositivo</a></li>
+                    <li><a href="#omapa">O Mapa</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#contactos">Contactos</a></li>
+                </ul>
+            </nav>
+
+        <!-- CHECKBOX PARA MODO NOTURNO/DIURNO -->
+            <div class="theme-switch-wrapper">
+                <label for="modo-escuro" class="theme-label">
+                    <input type="checkbox" id="modo-escuro" class="theme-checkbox">
+                    <span>Modo escuro</span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- APRESENTAÇÃO INICIAL (HERO) + ESTATÍSTICAS SOBREPOSTAS -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <img src="imagens/logo_CAMARA.png" alt="Logótipo Câmara Municipal de Aveiro" class="hero-logo">
+                <h1>A BUGA II é a evolução do sistema de bicicletas de uso partilhado.</h1>
+            </div>
+
+            <div class="hero-stats-overlay" aria-label="Estatísticas do sistema BUGA II">
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-circle">204</div>
+                        <p class="stat-label">Bicicletas Novas</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-circle">136</div>
+                        <p class="stat-label">Bicicletas Disponíveis</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-circle">280</div>
+                        <p class="stat-label">Docas Disponíveis</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOCA2 E BUGA2 -->
+        <div class="buga-dock-track" id="buga-dock-track">
+            <figure class="dock-center" id="dock-center">
+                <img src="imagens/doca2.png" alt="Doca BUGA II">
+            </figure>
+
+            <figure class="buga-slide-left" id="buga-slide-left">
+                <img src="imagens/buga2.png" alt="Bicicleta BUGA II">
+            </figure>
+        </div>
+
+        <!-- BUGA II -->
+        <section id="buga2" class="content-section">
+            <div class="section-title-badge"> BUGA II </div>
+            <h2>Mobilidade Sustentável em Aveiro</h2>
+            <p class="section-text">
+                A nossa BUGA está diferente! Mais jovem, mais apelativa, mais funcional e adaptada a uma utilização mais simples e eficaz.
+                Totalmente renovada, a nova BUGA vai ajudá-lo a descobrir Aveiro, os nossos Canais, a Arte Nova, os Museus, as Salinas... e até os Ovos Moles.
+            </p>
+            <figure>
+                <img src="imagens/doca_iefp2.jpeg" alt="Doca BUGA II">
+                <figcaption>Doca das Bugas no IEFP de Aveiro</figcaption>
+            </figure>
+        </section>
+
+        <!-- DISPOSITIVO -->
+        <section id="comofunciona" class="app-section">
+            <div class="section-title-badge">DISPOSITIVO BUGA II</div>
+            <h2>Tudo SIMPLIFICADO</h2>
+            <p class="section-text">
+                O dispositivo BUGA II facilita o seu percurso pela cidade, tornando a mobilidade mais acessível e eficiente. Com esta nova atualização, passa a contar com orientação em tempo real, além de um sistema de bloqueio e desbloqueio muito mais seguro e simples.
+            </p>
+
+            <figure>
+                <img src="imagens/guiador.jpg" alt="Guiador da BUGA II">
+                <figcaption>Guiador da BUGA com o novo ecrã e comando instalados</figcaption>
+            </figure>
+
+            <div class="device-pair">
+                <figure class="device-item">
+                    <img src="imagens/comando_salina.png" alt="Comando da BUGA II">
+                </figure>
+                <figure class="device-item">
+                    <img src="imagens/display_bugaII.png" alt="Display da BUGA II">
+                </figure>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Descubra a sua facilidade de funcionamento</h3>
+                    <p>Experimente aqui mesmo!</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Regista-te</h3>
+                    <p>Introduz os teus dados e torna-te membro da BUGA II</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Pedala!</h3>
+                    <p>Retira a bicicleta da doca e começa a pedalar.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Devolve</h3>
+                    <p>Deixa a BUGA na doca mais próxima no final.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAPA E DOCAS -->
+        <section id="omapa" class="map-section">
+            <div class="section-title-badge">MAPA E DOCAS</div>
+            <h2>Estado das Docas em Tempo Real</h2>
+            <div class="map-container-mock">
+                <div class="stations-list">
+                    <div class="station-item"><span>01 - Praça do Município</span> <span class="badge-ok">Ativa</span></div>
+                    <div class="station-item"><span>02 - Estação CP Nascente</span> <span class="badge-ok">Ativa</span></div>
+                    <div class="station-item"><span>03 - Estação CP Poente</span> <span class="badge-ok">Ativa</span></div>
+                    <div class="station-item"><span>04 - Avenida 5 de Outubro</span> <span class="badge-ok">Ativa</span></div>
+                    <div class="station-item"><span>05 - Cais do Côjo</span> <span class="badge-ok">Ativa</span></div>
+                </div>
+                <div class="map-view">
+                    <figure>
+                        <img src="imagens/mapa_limite.jpg" alt="Mapa com os limites">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- PERGUNTAS FREQUENTES (FAQs) -->
+        <section id="faq" class="faq-section">
+            <div class="section-title-badge">PERGUNTAS FREQUENTES</div>
+            <h2>FAQs</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>Quais os benefícios de ter um sistema de bicicletas públicas partilhadas?</summary>
+                    <p>Promove a sustentabilidade ambiental, hábitos de vida saudáveis e mobilidade rápida na cidade.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Como posso utilizar o serviço/bicicletas?</summary>
+                    <p>Através da aplicação móvel oficial ou de um cartão físico emitido nos locais autorizados.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Quanto é que vai custar a utilização da BUGA?</summary>
+                    <p>O sistema integrado de mobilidade suave possui condições acessíveis de utilização.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CONTACTOS E FORMULÁRIO -->
+        <section id="contactos" class="contact-section">
+            <div class="section-title-badge">Contactos</div>
+            <p>Loja BUGA | Praça do Mercado, 3800-095 Aveiro</p>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="nome" class="form-label">Nome:</label>
+                    <input type="text" id="nome" name="nome" class="form-control" required placeholder="O teu nome">
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email:</label>
+                    <input type="email" id="email" name="email" class="form-control" required placeholder="o_teu_email@exemplo.com">
+                </div>
+                <div class="form-group">
+                    <label for="assunto" class="form-label">Assunto:</label>
+                    <input type="text" id="assunto" name="assunto" class="form-control" required placeholder="Assunto da mensagem">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem" class="form-label">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" class="form-control" required placeholder="Escreve aqui a tua mensagem..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-bugas">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p><strong>BUGA</strong> — Câmara Municipal de Aveiro</p>
+            <p class="academic-note">Projeto académico — website não oficial | Desenvolvido por [O teu Nome]</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript-->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
